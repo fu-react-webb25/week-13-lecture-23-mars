@@ -41,3 +41,9 @@
   background-color: yellow;
   grid-column: auto / span 6;
 }
+
+.header, .article, .aside, .footer {
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+}

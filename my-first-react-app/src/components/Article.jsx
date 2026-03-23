@@ -1,7 +1,9 @@
 
-const Article = () => {
+const Article = ({ subject }) => {
   return (
-    <article className="article">Article</article>
+    <article className="article">
+      { subject }
+    </article>
   )
 }
 

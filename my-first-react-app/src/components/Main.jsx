@@ -3,10 +3,10 @@ import Article from "./Article";
 const Main = () => {
   return (
     <main className="main">
-      <Article />
-      <Article />
-      <Article />
-      <Article />
+      <Article subject="Weather" />
+      <Article subject="Sports" />
+      <Article subject="Economy" />
+      <Article subject="Music" />
     </main>
   )
 }
