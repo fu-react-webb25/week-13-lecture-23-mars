@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: 120px auto 120px;
+  gap: .5rem;
+}
+
+.header {
+  background-color: blue;
+  grid-column: auto / span 6;
+}
+
+.main {
+  background-color: green;
+  grid-column: auto / span 4;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding: 0.5rem;
+
+  .article {
+    background-color: cornflowerblue;
+    flex: 1;
+  }
+}
+
+.aside {
+  background-color: red;
+  grid-column: auto / span 2;
+}
+
+.footer {
+  background-color: yellow;
+  grid-column: auto / span 6;
+}
